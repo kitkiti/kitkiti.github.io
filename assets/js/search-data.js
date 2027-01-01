@@ -51,11 +51,116 @@ ninja.data = [{
               handler: () => {
                 window.location.href = "/misc/";
               },
-            },{id: "books-the-godfather",
-          title: 'The Godfather',
+            },{id: "books-allegiant",
+          title: 'Allegiant',
           description: "",
           section: "Books",handler: () => {
-              window.location.href = "/books/the_godfather/";
+              window.location.href = "/books/allegiant/";
+            },},{id: "books-catching-fire",
+          title: 'Catching Fire',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/catching_fire/";
+            },},{id: "books-city-of-ashes",
+          title: 'City of Ashes',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/city_of_ashes/";
+            },},{id: "books-city-of-bones",
+          title: 'City of Bones',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/city_of_bones/";
+            },},{id: "books-city-of-fallen-angels",
+          title: 'City of Fallen Angels',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/city_of_fallen_angels/";
+            },},{id: "books-city-of-glass",
+          title: 'City of Glass',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/city_of_glass/";
+            },},{id: "books-city-of-heavenly-fire",
+          title: 'City of Heavenly Fire',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/city_of_heavenly_fire/";
+            },},{id: "books-city-of-lost-souls",
+          title: 'City of Lost Souls',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/city_of_lost_souls/";
+            },},{id: "books-the-death-cure",
+          title: 'The Death Cure',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/death_cure/";
+            },},{id: "books-divergent",
+          title: 'Divergent',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/divergent/";
+            },},{id: "books-fahrenheit-451",
+          title: 'Fahrenheit 451',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/fahrenheit_451/";
+            },},{id: "books-the-hunger-games",
+          title: 'The Hunger Games',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/hunger_games/";
+            },},{id: "books-insurgent",
+          title: 'Insurgent',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/insurgent/";
+            },},{id: "books-looking-for-alaska",
+          title: 'Looking for Alaska',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/looking_for_alaska/";
+            },},{id: "books-the-maze-runner",
+          title: 'The Maze Runner',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/maze_runner/";
+            },},{id: "books-mockingjay",
+          title: 'Mockingjay',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/mockingjay/";
+            },},{id: "books-paper-towns",
+          title: 'Paper Towns',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/paper_towns/";
+            },},{id: "books-pride-and-prejudice",
+          title: 'Pride and Prejudice',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/pride_and_prejudice/";
+            },},{id: "books-the-scorch-trials",
+          title: 'The Scorch Trials',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/scorch_trials/";
+            },},{id: "books-to-kill-a-mockingbird",
+          title: 'To Kill a Mockingbird',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/to_kill_a_mockingbird/";
+            },},{id: "books-veronika-decides-to-die",
+          title: 'Veronika Decides to Die',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/veronika_decides_to_die/";
+            },},{id: "books-wuthering-heights",
+          title: 'Wuthering Heights',
+          description: "",
+          section: "Books",handler: () => {
+              window.location.href = "/books/wuthering_heights/";
             },},{id: "news-our-preprint-on-representation-aware-unlearning-via-activation-signatures-is-now-available-on-arxiv",
           title: 'Our preprint on representation-aware unlearning via activation signatures is now available on arXiv....',
           description: "",
