@@ -48,6 +48,6 @@ research_profile:
     - Knowledge editing
 ---
 
-I am an Adjunct Lecturer in the Department of Computer Science and Engineering at BRAC University. My research is broadly in AI safety and trustworthy AI, with a focus on understanding how the internal states and mechanisms of language models relate to their observable behavior.
+I am an Adjunct Lecturer in the Department of Computer Science and Engineering at BRAC University, where I completed my B.Sc. in Computer Science and Engineering with a CGPA of 3.99/4.00 and received the **Vice-Chancellor’s Gold Medal (2026)**. My research is broadly in AI safety and trustworthy AI, with a focus on understanding how the internal states and mechanisms of language models relate to their observable behavior.
 
 I am particularly interested in settings where behavior can give an incomplete picture of what a model represents internally. My work spans mechanistic interpretability, machine unlearning, and knowledge editing, with an emphasis on representation-level and causal analyses that can help us evaluate and intervene on language models more reliably.

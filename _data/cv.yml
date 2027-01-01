@@ -13,7 +13,7 @@ cv:
   sections:
     Profile:
       - label: Summary
-        details: Adjunct Lecturer at BRAC University and AI researcher interested in language-model unlearning, knowledge editing, mechanistic interpretability, and representation learning. BSc in Computer Science and Engineering from BRAC University with a CGPA of 3.99/4.00.
+        details: Adjunct Lecturer at BRAC University and AI researcher interested in language-model unlearning, knowledge editing, mechanistic interpretability, and representation learning. Earned a B.Sc. in Computer Science and Engineering from BRAC University with a CGPA of 3.99/4.00 and received the Vice-Chancellor’s Gold Medal (2026).
 
     Education:
       - institution: BRAC University
@@ -21,12 +21,13 @@ cv:
         area: Computer Science and Engineering
         studyType: Bachelor of Science
         start_date: 2022
-        end_date: 2026
+        end_date: 2025
         score: CGPA 3.99/4.00
         highlights:
+          - Received the Vice-Chancellor’s Gold Medal at BRAC University's 18th Convocation in a graduating cohort of 875 CSE students.
           - Member of the Robotics Club of BRAC University and Junior Executive at the BRAC University Community Service Club.
           - Participated in Inter University Programming Contests.
-          - Named to the VC's List in 10 of 11 semesters and received a 75% merit-based scholarship.
+          - Named to the VC's List in 10 of 11 semesters and received a 75% merit-based tuition scholarship for eight consecutive semesters.
 
       - institution: Feni Girls' Cadet College
         location: Feni, Bangladesh
@@ -85,12 +86,12 @@ cv:
           - Jareen Tasneem Khondaker
           - Tasfia Zaman
           - Farig Sadeque
-        publisher: "Accepted to the BlackboxNLP 2026 Reproducibility Special Track (forthcoming)"
-        date: 2026-09-02
-        url: https://blackboxnlp.github.io/2026/accepted_papers/
+        publisher: "Proceedings of the 9th BlackboxNLP Workshop: Analyzing and Interpreting Neural Networks for NLP"
+        date: 2026-10
+        url: https://aclanthology.org/2026.blackboxnlp-1.71/
         summary: Reproduces and extends the analysis of attention-sink mechanisms across model architectures.
 
-      - title: "Representation-Aware Unlearning via Activation Signatures: From Suppression to Entity-Signature Erasure"
+      - title: "Representation-Aware Unlearning via Activation Signatures: From Suppression to Entity-Signature Attenuation"
         authors:
           - Syed Naveed Mahmood
           - Md. Rezaur Rahman Bhuiyan
@@ -100,10 +101,10 @@ cv:
           - K. M. Shadman Wadith
           - Nazia Tasnim
           - Farig Sadeque
-        publisher: "Accepted to Findings of EMNLP 2026 (forthcoming); arXiv preprint"
-        releaseDate: 2026-01-15
-        url: https://arxiv.org/abs/2601.10566
-        summary: Representation-aware unlearning through activation signatures for durable knowledge erasure. Tasfia Zaman and Md. Rezaur Rahman Bhuiyan contributed equally.
+        publisher: "Findings of the Association for Computational Linguistics: EMNLP 2026"
+        releaseDate: 2026-10
+        url: https://aclanthology.org/2026.findings-emnlp.528/
+        summary: Uses activation signatures to attenuate internal representations during entity-level unlearning. Md. Rezaur Rahman Bhuiyan and Tasfia Zaman contributed equally.
 
     Projects:
       - name: HyperCite - AI Research Summarization & Collaboration Hub
@@ -132,8 +133,13 @@ cv:
           - Added role-based access control and a template-driven frontend.
 
     Awards:
+      - name: Vice-Chancellor’s Gold Medal
+        date: 2026-12-03
+        location: BRAC University
+        summary: Awarded at the 18th Convocation for academic excellence in Computer Science and Engineering in a graduating cohort of 875 CSE students.
+
       - name: System Analysis and Design Project Showcase
-        date: 2025
+        date: 2026
         location: BRAC University
         summary: Ranked first among 120+ teams for HyperCite.
 
@@ -155,7 +161,7 @@ cv:
       - name: Merit-Based Scholarship
         date: 2023-2025
         location: BRAC University
-        summary: Received a 75% tuition scholarship based on academic performance.
+        summary: Received a 75% merit-based tuition scholarship for eight consecutive semesters.
 
     Skills:
       - label: Languages
