@@ -77,9 +77,13 @@ layout: default
       </p>
     {% endif %}
     <p class="post-tags">
-      <a href="{{ year | prepend: '/books/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}</a>
+      {% if year != blank %}
+        <a href="{{ year | prepend: '/books/' | relative_url }}"> <i class="fa-solid fa-calendar fa-sm"></i> {{ year }}</a>
+      {% endif %}
       {% if tags != '' %}
-        &nbsp;&middot;&nbsp;
+        {% if year != blank %}
+          &nbsp;&middot;&nbsp;
+        {% endif %}
         {% for tag in page.tags %}
           <a href="{{ tag | slugify | prepend: '/books/tag/' | relative_url }}"> <i class="fa-solid fa-hashtag fa-sm"></i> {{ tag }}</a>
           {% unless forloop.last %}
@@ -89,7 +93,9 @@ layout: default
       {% endif %}
 
       {% if categories != '' %}
-        &nbsp;&middot;&nbsp;
+        {% if year != blank or tags != '' %}
+          &nbsp;&middot;&nbsp;
+        {% endif %}
         {% for category in page.categories %}
           <a href="{{ category | slugify | prepend: '/books/category/' | relative_url }}"> <i class="fa-solid fa-tag fa-sm"></i> {{ category }}</a>
           {% unless forloop.last %}
@@ -102,7 +108,8 @@ layout: default
   </header>
 
   <article>
-    {% if content == '' %}
+    {% assign review_content = content | strip %}
+    {% if review_content == empty %}
       <figure class="empty-review">
         {% if page.cover %}
           <img class="empty-review-cover" alt="{{ page.title }} cover" src="{{ site.baseurl }}/{{ page.cover }}">

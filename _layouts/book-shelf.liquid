@@ -8,13 +8,15 @@ layout: page
   {% if collection and collection.size > 0 %}
     {% for item in collection reversed %}
       {% assign current_year = item.started | date: '%Y' %}
-      {% if current_year != year %}
+      {% if forloop.first or current_year != year %}
         {% unless forloop.first %}
           </ul>
         {% endunless %}
-        <h1 id="y{{item.started | date: "%Y"}}">
-          <a href="{{ current_year | prepend: '/books/' | relative_url }}">{{ current_year }}</a>
-        </h1>
+        {% if current_year != blank %}
+          <h1 id="y{{ current_year }}">
+            <a href="{{ current_year | prepend: '/books/' | relative_url }}">{{ current_year }}</a>
+          </h1>
+        {% endif %}
         <ul>
           {% assign year = current_year %}
       {% endif %}
